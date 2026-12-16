@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-1"
+  region = "ca-central-1"
 }
 
 module "vpc" {
@@ -23,7 +23,7 @@ module "subnets" {
 
   nat_gateway_enabled = true
   single_nat_gateway  = true
-  availability_zones  = ["us-east-1a", "us-east-1b", "us-east-1c"]
+  availability_zones  = ["ca-central-1a", "ca-central-1b", "ca-central-1c"]
   vpc_id              = module.vpc.vpc_id
   cidr_block          = module.vpc.vpc_cidr_block
   ipv6_cidr_block     = module.vpc.ipv6_cidr_block
